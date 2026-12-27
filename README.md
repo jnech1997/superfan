@@ -28,7 +28,7 @@ The other sports have the same areas, without the hockey-only items (lines, goal
 
 ## Content policy (copyright)
 
-**This build is for personal use on your own phone. Do not distribute it.** It shows team logos and player photos, which belong to the leagues, teams, and photographers. It shows no article text or article photos.
+**This repo is a source-only portfolio project. The app is not published or distributed.** It shows team logos and player photos, which belong to the leagues, teams, and photographers. It shows no article text or article photos.
 
 - **Teams** appear as logos from ESPN's image server (`TeamBadge` in `src/components/ui.tsx`). The abbreviation in the team's colors is the fallback.
 - **Players** appear as headshots from the NHL and ESPN image servers (`PlayerAvatar`). The jersey number or initials are the fallback.
