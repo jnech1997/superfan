@@ -1,4 +1,4 @@
-# Superfan 🏒🏈🏀⚾
+# Superfan
 
 An iPhone and Android app for following your team in the **NHL, NFL, NBA, and MLB**. Built with Expo (React Native + TypeScript).
 The whole app takes on your team's colors.
