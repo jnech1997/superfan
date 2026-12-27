@@ -432,7 +432,10 @@ export function LinkButton({ label, url, icon }: { label: string; url: string; i
   );
 }
 
-export function openLink(url: string) {
+/** Link URLs come from API responses. Use HTTPS (ESPN still sends some http links) and ignore all other schemes. */
+export function openLink(rawUrl: string) {
+  const url = rawUrl.replace(/^http:\/\//i, 'https://');
+  if (!/^https:\/\//i.test(url)) return;
   Haptics.selectionAsync().catch(() => {});
   openBrowserAsync(url).catch(() => {});
 }
